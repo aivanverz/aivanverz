@@ -10,4 +10,4 @@ Infraestructura, sobre todo: skills de Claude Code, scripts de automatización, 
 
 ## Dónde más
 
-[aivanverz.com](https://aivanverz.com) · [LinkedIn](https://linkedin.com/in/aivanverz) · [YouTube](https://www.youtube.com/@aivanverz) · ivan@incentiv.lat
+[ivanverzoub.com](https://ivanverzoub.com) · [LinkedIn](https://linkedin.com/in/ivanverzoub) · [YouTube](https://www.youtube.com/@ivanverzoub) · ivan@incentiv.lat
