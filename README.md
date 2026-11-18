@@ -1,8 +1,8 @@
 # Ivan Verzoub
 
-**IA aplicada y estrategia comercial.** Lo que ya hacés bien, amplificado, sin más trabajo.
+**Eventos corporativos y estrategia comercial.** Lo que ya hacés bien, amplificado, sin más trabajo.
 
-Fundador de [IncentiV](https://incentiv.lat): IA para empresas que ya ganan. Antes, cinco años en ventas de tecnología en Oracle, MongoDB y AWS: USD 7M cerrados, en tres idiomas. Buenos Aires · ES / EN / DE.
+Fundador de [IncentiV](https://incentiv.lat): lo digital de tu empresa, hecho con IA. Antes, cinco años en ventas de tecnología en Oracle, MongoDB y AWS: USD 7M cerrados, en tres idiomas. Buenos Aires · ES / EN / DE.
 
 ## Qué hay acá
 
