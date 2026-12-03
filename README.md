@@ -1,12 +1,10 @@
 # Ivan Verzoub
 
-**Eventos corporativos y estrategia comercial.** Lo que ya hacés bien, amplificado, sin más trabajo.
-
-Fundador de [IncentiV](https://incentiv.lat): lo digital de tu empresa, hecho con IA. Antes, cinco años en ventas de tecnología en Oracle, MongoDB y AWS: USD 7M cerrados, en tres idiomas. Buenos Aires · ES / EN / DE.
+**Viajes de incentivo y eventos corporativos.** Vendí USD 7 M de software en Oracle, MongoDB y AWS, y me gané el viaje. Ahora armo ese viaje para equipos comerciales en [AV Business & Communication](https://av-buscom.com.ar). Buenos Aires · ES / EN / DE.
 
 ## Qué hay acá
 
-Infraestructura, sobre todo: skills de Claude Code, scripts de automatización, pipelines de render y lo que voy aprendiendo, a la vista. El trabajo comercial está en [incentiv.lat](https://incentiv.lat).
+Infraestructura, sobre todo: skills de Claude Code, scripts de automatización, pipelines de render y lo que voy aprendiendo, a la vista.
 
 ## Dónde más
 
